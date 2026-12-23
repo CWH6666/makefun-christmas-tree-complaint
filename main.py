@@ -9,8 +9,7 @@ Drafts considered (GPT multi-draft, critique, judge rounds directed by me):
 3. Winner below: the pitcher raises hope, the lifted tree skirt is
    the tree begging, and Mr. Coffee gets the water instead.
 
-Revision note: first draft said "you fill Mr. Coffee"; "water" is the
-tree's own word for it, which is what makes the voice land.
+Revision note: the pitcher raises hope, the lifted skirt is the tree begging, and the water goes to Mr. Coffee instead. Final wording tightened after a test run.
 """
 
 import os
@@ -26,7 +25,7 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
-    print(f"({len(ENTRY)} chars, limit {LIMIT}, Mr. Coffee drinks first, the tree waits)")
+    print(f"({len(ENTRY)} chars, limit {LIMIT}, six a.m. and still thirsty)")
 
 
 if __name__ == "__main__":
